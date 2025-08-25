@@ -1,16 +1,20 @@
-# weatherapp
+# WeatherApp
 
-A new Flutter project.
+A simple and modern **Weather Application** built using **Flutter**.  
+It fetches real-time weather data and displays it in a clean and user-friendly UI.  
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 🚀 Features
 
-A few resources to get you started if this is your first Flutter project:
+- 🌍 Get real-time weather updates by city name  
+- 📍 Detect location and show current weather (GPS support)  
+- 🌡️ Temperature, humidity, wind speed, and condition details  
+- ☀️ Dynamic weather icons & backgrounds  
+- 🔍 Search for weather in any city  
+- 📱 Works on Android & iOS  
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 📂 Project Structure
+
